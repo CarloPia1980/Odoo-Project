@@ -17,22 +17,22 @@ export default function Footer() {
                 <a href="#" className="hover:text-[#4AC742]">Military & First Responder Discount</a>
               </li>
               <li>
-                <a href="#" className="hover:text-[#4AC742]">Warranty & Parts</a>
+                <Link to="/warranty" className="hover:text-[#4AC742]">Warranty & Parts</Link>
               </li>
               <li>
-                <a href="#" className="hover:text-[#4AC742]">Order Status Request</a>
+                <Link to="/order-status" className="hover:text-[#4AC742]">Order Status Request</Link>
               </li>
               <li>
-                <a href="#" className="hover:text-[#4AC742]">Find Installer</a>
+                <Link to="/find-installer" className="hover:text-[#4AC742]">Find Installer</Link>
               </li>
               <li>
                 <Link to="/faq" className="hover:text-[#4AC742]">FAQ</Link>
               </li>
               <li>
-                <a href="#" className="hover:text-[#4AC742]">CARB EO Stickers</a>
+                <Link to="/carb-eo-stickers" className="hover:text-[#4AC742]">CARB EO Stickers</Link>
               </li>
               <li>
-                <a href="#" className="hover:text-[#4AC742]">Contact Us</a>
+                <Link to="/contact" className="hover:text-[#4AC742]">Contact Us</Link>
               </li>
             </ul>
           </div>
@@ -46,13 +46,13 @@ export default function Footer() {
                 <Link to="/about" className="hover:text-[#4AC742]">About UGR</Link>
               </li>
               <li>
-                <a href="#" className="hover:text-[#4AC742]">Wholesale, Dealer</a>
+                <Link to="/wholesale" className="hover:text-[#4AC742]">Wholesale, Dealer</Link>
               </li>
               <li>
-                <a href="#" className="hover:text-[#4AC742]">Ambassadors</a>
+                <Link to="/ambassadors" className="hover:text-[#4AC742]">Ambassadors</Link>
               </li>
               <li>
-                <a href="#" className="hover:text-[#4AC742]">Careers</a>
+                <Link to="/careers" className="hover:text-[#4AC742]">Careers</Link>
               </li>
             </ul>
           </div>
@@ -63,13 +63,13 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2 text-[12px] opacity-80">
               <li>
-                <a href="#" className="hover:text-[#4AC742]">Shipping & Return Policy</a>
+                <Link to="/shipping-return-policy" className="hover:text-[#4AC742]">Shipping & Return Policy</Link>
               </li>
               <li>
-                <a href="#" className="hover:text-[#4AC742]">Privacy Policy</a>
+                <Link to="/privacy-policy" className="hover:text-[#4AC742]">Privacy Policy</Link>
             </li>
             <li>
-              <a href="#" className="hover:text-[#4AC742]">Do not sell my personal information</a>
+              <Link to="/do-not-sell" className="hover:text-[#4AC742]">Do Not Sell My Personal Information</Link>
             </li>
           </ul>
         </div>
@@ -77,10 +77,10 @@ export default function Footer() {
         <div>
           <ul className="space-y-2 text-[12px] opacity-80 mt-6 md:mt-0">
             <li>
-              <a href="#" className="hover:text-[#4AC742]">Refund Policy</a>
+              <Link to="/refund-policy" className="hover:text-[#4AC742]">Refund Policy</Link>
             </li>
             <li>
-              <a href="#" className="hover:text-[#4AC742]">Terms of Service</a>
+              <Link to="/terms-of-service" className="hover:text-[#4AC742]">Terms of Service</Link>
             </li>
           </ul>
         </div>
