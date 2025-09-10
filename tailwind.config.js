@@ -4,7 +4,7 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ["Inter", "system-ui", "Arial", "sans-serif"],
+        oswald: ["Oswald", "sans-serif"],
       },
       colors: {
         brand: {
